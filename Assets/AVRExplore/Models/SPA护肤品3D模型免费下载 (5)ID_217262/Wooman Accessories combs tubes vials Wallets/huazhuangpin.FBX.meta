@@ -1,0 +1,427 @@
+fileFormatVersion: 2
+guid: 66cd005712a83274f84fe65c620a6c56
+ModelImporter:
+  serializedVersion: 23
+  fileIDToRecycleName:
+    100000: Circle01
+    100002: Cylinder01
+    100004: Cylinder01 1
+    100006: Cylinder02
+    100008: Fluid
+    100010: Group01
+    100012: Group02
+    100014: Group03
+    100016: //RootNode
+    100018: Line01
+    100020: Line01 1
+    100022: Line01 2
+    100024: Line01 3
+    100026: Line01 4
+    100028: Line01 5
+    100030: Line01 6
+    100032: Line02
+    100034: Line02 1
+    100036: Line03
+    100038: Line04
+    100040: Line05
+    100042: Line06
+    100044: Line07
+    100046: Line08
+    100048: Line09
+    100050: Line10
+    100052: Line11
+    100054: Line12
+    100056: Line13
+    100058: Line14
+    100060: Object01
+    100062: Object01 1
+    100064: Object01 2
+    100066: Object01 3
+    100068: Object01 4
+    100070: Object01 5
+    100072: Object01 6
+    100074: Object01 7
+    100076: Object02
+    100078: Object03
+    100080: Object10
+    100082: Object11
+    100084: Object12
+    100086: Plane02
+    100088: Plane02 1
+    100090: Plane03
+    100092: Plane03 1
+    100094: Plane04
+    100096: Plane04 1
+    100098: Plane05
+    100100: Plane05 1
+    100102: SRG Armani
+    100104: SRG Cosmetic
+    100106: SRG Enjoy Hair Spray
+    100108: SRG Gliss Hair Spray
+    100110: SRG Little Black Dress
+    100112: SRG Rose
+    100114: SRG Shani Hair Spray
+    100116: SRG Treselle
+    100118: SRG Treselle01
+    100120: SRG varnish
+    100122: SRG varnish01
+    100124: SRG varnish02
+    100126: SRG varnish03
+    100128: SRG varnish04
+    100130: SRG varnish05
+    100132: Varnish
+    100134: Varnish01
+    100136: Varnish02
+    100138: Varnish03
+    100140: Varnish04
+    100142: Varnish05
+    100144: "\u3000\uE813\uE811"
+    100146: "\uE814\uE812"
+    400000: Circle01
+    400002: Cylinder01
+    400004: Cylinder01 1
+    400006: Cylinder02
+    400008: Fluid
+    400010: Group01
+    400012: Group02
+    400014: Group03
+    400016: //RootNode
+    400018: Line01
+    400020: Line01 1
+    400022: Line01 2
+    400024: Line01 3
+    400026: Line01 4
+    400028: Line01 5
+    400030: Line01 6
+    400032: Line02
+    400034: Line02 1
+    400036: Line03
+    400038: Line04
+    400040: Line05
+    400042: Line06
+    400044: Line07
+    400046: Line08
+    400048: Line09
+    400050: Line10
+    400052: Line11
+    400054: Line12
+    400056: Line13
+    400058: Line14
+    400060: Object01
+    400062: Object01 1
+    400064: Object01 2
+    400066: Object01 3
+    400068: Object01 4
+    400070: Object01 5
+    400072: Object01 6
+    400074: Object01 7
+    400076: Object02
+    400078: Object03
+    400080: Object10
+    400082: Object11
+    400084: Object12
+    400086: Plane02
+    400088: Plane02 1
+    400090: Plane03
+    400092: Plane03 1
+    400094: Plane04
+    400096: Plane04 1
+    400098: Plane05
+    400100: Plane05 1
+    400102: SRG Armani
+    400104: SRG Cosmetic
+    400106: SRG Enjoy Hair Spray
+    400108: SRG Gliss Hair Spray
+    400110: SRG Little Black Dress
+    400112: SRG Rose
+    400114: SRG Shani Hair Spray
+    400116: SRG Treselle
+    400118: SRG Treselle01
+    400120: SRG varnish
+    400122: SRG varnish01
+    400124: SRG varnish02
+    400126: SRG varnish03
+    400128: SRG varnish04
+    400130: SRG varnish05
+    400132: Varnish
+    400134: Varnish01
+    400136: Varnish02
+    400138: Varnish03
+    400140: Varnish04
+    400142: Varnish05
+    400144: "\u3000\uE813\uE811"
+    400146: "\uE814\uE812"
+    2100000: SRG Enjoy Hair Spray Cup
+    2100002: SRG Enjoy Hair Spray Base
+    2100004: SRG Gluss Kur Hair Spray Base
+    2100006: SRG Gluss Kur Hair Spray Cup
+    2100008: SRG Shani Hair Spray Cup
+    2100010: SRG Shani Hair Spray Base
+    2100012: SRG Silver
+    2100014: SRG Glass Paul Smith
+    2100016: SRG Fluid Pink
+    2100018: SRG Glass Armsni Code Blue
+    2100020: SRG Daisy
+    2100022: SRG Black Rubber Matte
+    2100024: SRG Red Plastic
+    2100026: SRG Black Plastic
+    2100028: SRG Net
+    2100030: SRG Gold Clear
+    2100032: SRG Glass Clear
+    2100034: SRG Little Black Dress
+    2100036: SRG Fluid
+    2100038: SRG Glass Treselle Pink
+    2100040: SRG Gold Pink
+    2100042: SRG Gold Pink Bumped
+    2100044: SRG Glass Varnish Maxmar
+    2100046: SRG Gold
+    2100048: SRG Varnish Pink
+    2100050: SRG Glass Treselle Gold
+    2100052: SRG Gold Matte
+    2100054: SRG Varnish Green
+    2100056: SRG Varnish White
+    2100058: SRG Varnish Brown
+    2100060: SRG Varnish Red
+    2100062: SRG Varnish Black
+    2300000: Circle01
+    2300002: Cylinder01
+    2300004: Cylinder01 1
+    2300006: Cylinder02
+    2300008: Fluid
+    2300010: Line01
+    2300012: Line01 1
+    2300014: Line01 2
+    2300016: Line01 3
+    2300018: Line01 4
+    2300020: Line01 5
+    2300022: Line01 6
+    2300024: Line02
+    2300026: Line02 1
+    2300028: Line03
+    2300030: Line04
+    2300032: Line05
+    2300034: Line06
+    2300036: Line07
+    2300038: Line08
+    2300040: Line09
+    2300042: Line10
+    2300044: Line11
+    2300046: Line12
+    2300048: Line13
+    2300050: Line14
+    2300052: Object01
+    2300054: Object01 1
+    2300056: Object01 2
+    2300058: Object01 3
+    2300060: Object01 4
+    2300062: Object01 5
+    2300064: Object01 6
+    2300066: Object01 7
+    2300068: Object02
+    2300070: Object03
+    2300072: Object10
+    2300074: Object11
+    2300076: Object12
+    2300078: Plane02
+    2300080: Plane02 1
+    2300082: Plane03
+    2300084: Plane03 1
+    2300086: Plane04
+    2300088: Plane04 1
+    2300090: Plane05
+    2300092: Plane05 1
+    2300094: Varnish
+    2300096: Varnish01
+    2300098: Varnish02
+    2300100: Varnish03
+    2300102: Varnish04
+    2300104: Varnish05
+    3300000: Circle01
+    3300002: Cylinder01
+    3300004: Cylinder01 1
+    3300006: Cylinder02
+    3300008: Fluid
+    3300010: Line01
+    3300012: Line01 1
+    3300014: Line01 2
+    3300016: Line01 3
+    3300018: Line01 4
+    3300020: Line01 5
+    3300022: Line01 6
+    3300024: Line02
+    3300026: Line02 1
+    3300028: Line03
+    3300030: Line04
+    3300032: Line05
+    3300034: Line06
+    3300036: Line07
+    3300038: Line08
+    3300040: Line09
+    3300042: Line10
+    3300044: Line11
+    3300046: Line12
+    3300048: Line13
+    3300050: Line14
+    3300052: Object01
+    3300054: Object01 1
+    3300056: Object01 2
+    3300058: Object01 3
+    3300060: Object01 4
+    3300062: Object01 5
+    3300064: Object01 6
+    3300066: Object01 7
+    3300068: Object02
+    3300070: Object03
+    3300072: Object10
+    3300074: Object11
+    3300076: Object12
+    3300078: Plane02
+    3300080: Plane02 1
+    3300082: Plane03
+    3300084: Plane03 1
+    3300086: Plane04
+    3300088: Plane04 1
+    3300090: Plane05
+    3300092: Plane05 1
+    3300094: Varnish
+    3300096: Varnish01
+    3300098: Varnish02
+    3300100: Varnish03
+    3300102: Varnish04
+    3300104: Varnish05
+    4300000: Object01
+    4300002: Line01
+    4300004: Line01
+    4300006: Object01
+    4300008: Object01
+    4300010: Line01
+    4300012: Object01
+    4300014: Line01
+    4300016: Fluid
+    4300018: Cylinder01
+    4300020: Object01
+    4300022: Plane04
+    4300024: Object01
+    4300026: Plane02
+    4300028: Object10
+    4300030: Plane03
+    4300032: Object03
+    4300034: Plane05
+    4300036: Plane03
+    4300038: Plane05
+    4300040: Plane04
+    4300042: Circle01
+    4300044: Plane02
+    4300046: Object01
+    4300048: Line01
+    4300050: Cylinder01
+    4300052: Cylinder02
+    4300054: Object01
+    4300056: Object02
+    4300058: Line02
+    4300060: Line01
+    4300062: Line01
+    4300064: Line02
+    4300066: Varnish
+    4300068: Object11
+    4300070: Object12
+    4300072: Line03
+    4300074: Line04
+    4300076: Line05
+    4300078: Line06
+    4300080: Varnish01
+    4300082: Line07
+    4300084: Line08
+    4300086: Varnish02
+    4300088: Line09
+    4300090: Line10
+    4300092: Varnish03
+    4300094: Line11
+    4300096: Line12
+    4300098: Varnish04
+    4300100: Line13
+    4300102: Line14
+    4300104: Varnish05
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    previousCalculatedGlobalScale: 1
+    hasPreviousCalculatedGlobalScale: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    rootMotionBoneRotation: {x: 0, y: 0, z: 0, w: 1}
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 0
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

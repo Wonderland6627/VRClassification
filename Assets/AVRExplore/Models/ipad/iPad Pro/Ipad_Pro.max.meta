@@ -1,0 +1,156 @@
+fileFormatVersion: 2
+guid: 446f7c34e9ac09848a698740cacbc1fe
+ModelImporter:
+  serializedVersion: 23
+  fileIDToRecycleName:
+    100000: //RootNode
+    100002: ipadGold
+    100004: ipadSilver
+    100006: ipadSpaceGray
+    100008: pencil002
+    100010: "\u3000\uE813\uE811"
+    100012: "\uE814\uE812"
+    400000: //RootNode
+    400002: ipadGold
+    400004: ipadSilver
+    400006: ipadSpaceGray
+    400008: pencil002
+    400010: "\u3000\uE813\uE811"
+    400012: "\uE814\uE812"
+    2100000: 'Material #127'
+    2100002: ipadBaseSilver
+    2100004: 'Material #137'
+    2100006: 'Material #138'
+    2100008: 'Material #139'
+    2100010: 'Material #140'
+    2100012: 'Material #133'
+    2100014: 'Material #134'
+    2100016: 'Material #135'
+    2100018: 'Material #132'
+    2100020: 'Material #130'
+    2100022: 'Material #136'
+    2100024: 'Material #131'
+    2100026: 'Material #142'
+    2100028: 'Material #141'
+    2100030: Metalpencil
+    2100032: 'Material #99'
+    2100034: ipadBaseSpaceGray
+    2100036: 'Material #109'
+    2100038: 'Material #110'
+    2100040: 'Material #111'
+    2100042: 'Material #112'
+    2100044: 'Material #105'
+    2100046: 'Material #106'
+    2100048: 'Material #107'
+    2100050: 'Material #104'
+    2100052: 'Material #102'
+    2100054: 'Material #108'
+    2100056: 'Material #103'
+    2100058: 'Material #113'
+    2100060: ipadGold
+    2100062: 'Material #123'
+    2100064: 'Material #124'
+    2100066: 'Material #125'
+    2100068: 'Material #126'
+    2100070: 'Material #119'
+    2100072: 'Material #120'
+    2100074: 'Material #121'
+    2100076: 'Material #118'
+    2100078: 'Material #116'
+    2100080: 'Material #122'
+    2100082: 'Material #117'
+    2300000: ipadGold
+    2300002: ipadSilver
+    2300004: ipadSpaceGray
+    2300006: pencil002
+    3300000: ipadGold
+    3300002: ipadSilver
+    3300004: ipadSpaceGray
+    3300006: pencil002
+    4300000: ipadSilver
+    4300002: pencil002
+    4300004: ipadSpaceGray
+    4300006: ipadGold
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    previousCalculatedGlobalScale: 1
+    hasPreviousCalculatedGlobalScale: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    rootMotionBoneRotation: {x: 0, y: 0, z: 0, w: 1}
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 0
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

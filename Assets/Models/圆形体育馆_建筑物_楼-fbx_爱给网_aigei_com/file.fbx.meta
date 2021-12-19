@@ -1,0 +1,175 @@
+fileFormatVersion: 2
+guid: 88c339d98453a394484ed2aba1c86cdb
+ModelImporter:
+  serializedVersion: 23
+  fileIDToRecycleName:
+    100000: Arc04
+    100002: Circle01
+    100004: Color003.05
+    100006: //RootNode
+    100008: Line05
+    100010: Line06
+    100012: Line14
+    100014: Loft01
+    100016: Loft02
+    100018: Mesh02
+    100020: Object01
+    100022: Rectangle06
+    100024: Shape05
+    100026: Shape06
+    100028: Shape08
+    100030: Text01
+    400000: Arc04
+    400002: Circle01
+    400004: Color003.05
+    400006: //RootNode
+    400008: Line05
+    400010: Line06
+    400012: Line14
+    400014: Loft01
+    400016: Loft02
+    400018: Mesh02
+    400020: Object01
+    400022: Rectangle06
+    400024: Shape05
+    400026: Shape06
+    400028: Shape08
+    400030: Text01
+    2100000: tai
+    2100002: yan
+    2100004: 12 - Default
+    2100006: No Name
+    2100008: VRAYGALLS3
+    2100010: lb
+    2100012: "\u94DD\u677Fck1a"
+    2100014: wall1
+    2100016: "\u94DD\u677F"
+    2100018: zhu
+    2300000: Arc04
+    2300002: Circle01
+    2300004: Color003.05
+    2300006: Line05
+    2300008: Line06
+    2300010: Line14
+    2300012: Loft01
+    2300014: Loft02
+    2300016: Mesh02
+    2300018: Object01
+    2300020: Rectangle06
+    2300022: Shape05
+    2300024: Shape06
+    2300026: Shape08
+    2300028: Text01
+    3300000: Arc04
+    3300002: Circle01
+    3300004: Color003.05
+    3300006: Line05
+    3300008: Line06
+    3300010: Line14
+    3300012: Loft01
+    3300014: Loft02
+    3300016: Mesh02
+    3300018: Object01
+    3300020: Rectangle06
+    3300022: Shape05
+    3300024: Shape06
+    3300026: Shape08
+    3300028: Text01
+    4300000: Shape05
+    4300002: Shape06
+    4300004: Shape08
+    4300006: Loft01
+    4300008: Circle01
+    4300010: Color003.05
+    4300012: Loft02
+    4300014: Line05
+    4300016: Line06
+    4300018: Arc04
+    4300020: Line14
+    4300022: Text01
+    4300024: Mesh02
+    4300026: Rectangle06
+    4300028: Object01
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    previousCalculatedGlobalScale: 1
+    hasPreviousCalculatedGlobalScale: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    rootMotionBoneRotation: {x: 0, y: 0, z: 0, w: 1}
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 0
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

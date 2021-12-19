@@ -1,0 +1,262 @@
+fileFormatVersion: 2
+guid: d39ac18d04ea59d4db8abbc5eb701c7a
+ModelImporter:
+  serializedVersion: 23
+  fileIDToRecycleName:
+    100000: Aluminum_Bag
+    100002: bag
+    100004: Bag___Jelly
+    100006: //RootNode
+    100008: Boole
+    100010: Chips_Bag
+    100012: Cube
+    100014: Cube_2
+    100016: Cylinder
+    100018: Cylinder_2
+    100020: Cylinder_3
+    100022: Cylinder_4
+    100024: Cylinder_5
+    100026: Cylinder_6
+    100028: Cylinder_7
+    100030: Cylinder_8
+    100032: handle
+    100034: handle_2
+    100036: inner_planes
+    100038: Lace_01
+    100040: Lace_02
+    100042: Main_Bag___Deformers
+    100044: Main_Geometry
+    100046: Main_Geometry_2
+    100048: Main_Geometry_3
+    100050: Main_Geometry_4
+    100052: main_object
+    100054: Main_Shape
+    100056: Null
+    100058: Null_2
+    100060: Null_3
+    100062: Null_4
+    100064: Null_5
+    100066: Null_6
+    100068: Paper_Bag_01___Hard_Surface
+    100070: Paper_Bag___Thin_Paper
+    100072: Subdivision_Surface_1
+    100074: Subdivision_Surface_1_2
+    100076: Subdivision_Surface_2
+    100078: Subdivision_Surface_2_2
+    100080: Subdivision_Surface_2_3
+    100082: Subdivision_Surface_2_4
+    100084: Subdivision_Surface_2_Instance
+    100086: Subdivision_Surface_2_Instance_2
+    100088: Sweep
+    100090: Sweep_2
+    100092: Transparent_Material
+    100094: "\u3000\uE813\uE811"
+    100096: "\uE814\uE812"
+    400000: Aluminum_Bag
+    400002: bag
+    400004: Bag___Jelly
+    400006: //RootNode
+    400008: Boole
+    400010: Chips_Bag
+    400012: Cube
+    400014: Cube_2
+    400016: Cylinder
+    400018: Cylinder_2
+    400020: Cylinder_3
+    400022: Cylinder_4
+    400024: Cylinder_5
+    400026: Cylinder_6
+    400028: Cylinder_7
+    400030: Cylinder_8
+    400032: handle
+    400034: handle_2
+    400036: inner_planes
+    400038: Lace_01
+    400040: Lace_02
+    400042: Main_Bag___Deformers
+    400044: Main_Geometry
+    400046: Main_Geometry_2
+    400048: Main_Geometry_3
+    400050: Main_Geometry_4
+    400052: main_object
+    400054: Main_Shape
+    400056: Null
+    400058: Null_2
+    400060: Null_3
+    400062: Null_4
+    400064: Null_5
+    400066: Null_6
+    400068: Paper_Bag_01___Hard_Surface
+    400070: Paper_Bag___Thin_Paper
+    400072: Subdivision_Surface_1
+    400074: Subdivision_Surface_1_2
+    400076: Subdivision_Surface_2
+    400078: Subdivision_Surface_2_2
+    400080: Subdivision_Surface_2_3
+    400082: Subdivision_Surface_2_4
+    400084: Subdivision_Surface_2_Instance
+    400086: Subdivision_Surface_2_Instance_2
+    400088: Sweep
+    400090: Sweep_2
+    400092: Transparent_Material
+    400094: "\u3000\uE813\uE811"
+    400096: "\uE814\uE812"
+    2100000: paper_white
+    2100002: 07 - Default
+    2100004: Mat.1
+    2100006: plastic
+    2100008: Mat.1.1
+    2100010: Mat.1.2
+    2100012: Mat.1.3
+    2100014: Mat.1.4
+    2100016: Mat.1.5
+    2100018: 02 - Default
+    2100020: universal paper
+    2100022: universal paper.1
+    2100024: 01 - Default
+    2100026: 03 - Default
+    2300000: Boole
+    2300002: Cube
+    2300004: Cube_2
+    2300006: Cylinder
+    2300008: Cylinder_2
+    2300010: Cylinder_3
+    2300012: Cylinder_4
+    2300014: Cylinder_5
+    2300016: Cylinder_6
+    2300018: Cylinder_7
+    2300020: Cylinder_8
+    2300022: handle
+    2300024: handle_2
+    2300026: inner_planes
+    2300028: Main_Geometry_2
+    2300030: Main_Geometry_4
+    2300032: main_object
+    2300034: Main_Shape
+    2300036: Sweep
+    2300038: Sweep_2
+    3300000: Boole
+    3300002: Cube
+    3300004: Cube_2
+    3300006: Cylinder
+    3300008: Cylinder_2
+    3300010: Cylinder_3
+    3300012: Cylinder_4
+    3300014: Cylinder_5
+    3300016: Cylinder_6
+    3300018: Cylinder_7
+    3300020: Cylinder_8
+    3300022: handle
+    3300024: handle_2
+    3300026: inner_planes
+    3300028: Main_Geometry_2
+    3300030: Main_Geometry_4
+    3300032: main_object
+    3300034: Main_Shape
+    3300036: Sweep
+    3300038: Sweep_2
+    4300000: Cube
+    4300002: Boole
+    4300004: Cylinder
+    4300006: Cylinder_2
+    4300008: Cylinder_3
+    4300010: Cylinder_4
+    4300012: Sweep
+    4300014: Cylinder_5
+    4300016: Cylinder_6
+    4300018: Cylinder_7
+    4300020: Cylinder_8
+    4300022: Sweep_2
+    4300024: main_object
+    4300026: Cube_2
+    4300028: inner_planes
+    4300030: handle
+    4300032: handle_2
+    4300034: Main_Shape
+    4300036: Main_Geometry_2
+    4300038: Main_Geometry_4
+    7400000: Take 001
+    9500000: //RootNode
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    previousCalculatedGlobalScale: 0.001
+    hasPreviousCalculatedGlobalScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    rootMotionBoneRotation: {x: 0, y: 0, z: 0, w: 1}
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 2
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

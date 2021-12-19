@@ -1,0 +1,22 @@
+{
+    "gestures": [
+        {
+            "name": "Bianshen",
+            "hand": 1,
+            "isSynchronous": false,
+            "exampleCount": 26
+        },
+        {
+            "name": "Zaipeiliao",
+            "hand": 1,
+            "isSynchronous": true,
+            "exampleCount": 100
+        },
+        {
+            "name": "GuangBo",
+            "hand": 1,
+            "isSynchronous": true,
+            "exampleCount": 100
+        }
+    ]
+}
